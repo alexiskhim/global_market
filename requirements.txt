@@ -2,4 +2,4 @@ streamlit>=1.40,<2.0
 yfinance>=0.2.50
 pandas>=2.1
 requests>=2.31
-pykrx
+pykrx>=1.2.8,<2.0
